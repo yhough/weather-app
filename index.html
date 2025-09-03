@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href="styles.css" rel="stylesheet">
+    <title>Weather</title>
+</head>
+<body>
+    <main>
+        <section id="weatherForm">
+            <h1>Weather</h1>
+            <div id="weatherSearch"> 
+                <input type="text" id="cityInput" placeholder="Enter city name" required>
+                <button type="submit" id="submit" onclick="getWeather()" value="Search">Search</button>
+            </div>
+        <div id="weatherResult" style="display: none;"></div>
+        </section>
+    </main>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
